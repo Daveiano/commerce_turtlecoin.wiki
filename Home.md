@@ -5,3 +5,9 @@ Helpful Links:
 * [Types of releases for full projects](https://www.drupal.org/node/1025122)
 * [Git branching for Drupal.org projects](https://www.drupal.org/drupalorg/docs/build/git-branching-for-drupalorg-projects)
 * [Creating a project release](https://www.drupal.org/node/1068944)
+
+* [TurtlePay Public API Interface](https://docs.turtlepay.io/api/)
+* [TurtlePay Blockchain Cache API](https://docs.turtlepay.io/blockapi/)
+* [TRTL.Services API](https://trtl.services/docs/#/)
+* [Wallet & Daemon API](https://api-docs.turtlecoin.lol/?javascript#wallet-rpc-api)
+* [wallet-api](https://turtlecoin.github.io/wallet-api-docs/)
