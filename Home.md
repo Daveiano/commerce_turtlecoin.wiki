@@ -14,5 +14,5 @@
 * [TurtlePay Public API Interface](https://docs.turtlepay.io/api/)
 * [TurtlePay Blockchain Cache API](https://docs.turtlepay.io/blockapi/)
 * [TRTL.Services API](https://trtl.services/docs/#/)
-* [Wallet & Daemon API](https://api-docs.turtlecoin.lol/?javascript#wallet-rpc-api)
+* [TurtleCoind API](https://api-docs.turtlecoin.lol/?javascript#wallet-rpc-api)
 * [wallet-api](https://turtlecoin.github.io/wallet-api-docs/)
